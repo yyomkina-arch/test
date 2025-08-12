@@ -1,5 +1,3 @@
 # Hello, world! 
 
-I study in Netology
-
-11.08.2025
+Today is 12.08.2025
